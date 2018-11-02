@@ -597,7 +597,7 @@
       "YearLevel": {
         "Code": "P"
       },
-      "FTE": "0.5",
+      "FTE": 0.5,
       "Parent1Language": "1201",
       "Parent2Language": "1201",
       "LocalCampusId": "D",
